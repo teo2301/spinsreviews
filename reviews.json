@@ -1,47 +1,25 @@
 [
   {
-    "slug": "kendrick-good-kid-maad-city",
-    "artist": "Kendrick Lamar",
-    "album": "good kid, m.A.A.d city",
-    "year": 2012,
-    "genre": ["Hip-Hop", "Concept Album"],
-    "cover_color": "#8a5a3f",
-    "overall": 9.2,
-    "verdict": "A single Compton night stretched into a full coming-of-age film — every verse earns its runtime.",
-    "scores": {
-      "Production": 9,
-      "Songwriting": 10,
-      "Replay Value": 9,
-      "Sequencing": 10
-    },
-    "body": "There's a version of this album that's just a very good rap record. Instead Kendrick built a short film with a track counter, and the skits aren't filler — they're the connective tissue that makes the back half hit as hard as it does. The pacing across 'Sing About Me' into 'Real' is the best example of an album understanding exactly what it wants to say and refusing to rush getting there.",
-    "tracks": [
-      { "n": 1, "title": "Sherane a.k.a Master Splinter's Daughter", "note": "Sets the whole film in motion in under five minutes." },
-      { "n": 4, "title": "m.A.A.d city", "note": "The tempo switch still catches me every time. Pure adrenaline." },
-      { "n": 8, "title": "Sing About Me, I'm Dying of Thirst", "note": "The emotional center of the record. Three perspectives, one verse each." },
-      { "n": 12, "title": "Compton", "note": "A victory lap that earns its confidence after everything before it." }
-    ]
-  },
-  {
-    "slug": "radiohead-in-rainbows",
-    "artist": "Radiohead",
-    "album": "In Rainbows",
-    "year": 2007,
-    "genre": ["Alt Rock", "Electronic"],
-    "cover_color": "#3f5a52",
-    "overall": 8.8,
-    "verdict": "Warmer than anything else in their catalog without losing an ounce of unease.",
+    "slug": "atcq-midnight-marauders",
+    "artist": "A Tribe Called Quest",
+    "album": "Midnight Marauders",
+    "year": 1993,
+    "genre": ["Hip-Hop", "Jazz Rap"],
+    "cover_img": "covers/tribe.jpg",
+    "overall": 9.4,
+    "verdict": "The smoothest, most confident record in the Native Tongues catalog — jazz-rap at its absolute peak.",
     "scores": {
       "Production": 10,
-      "Songwriting": 8,
-      "Replay Value": 9,
-      "Sequencing": 8
+      "Songwriting": 9,
+      "Replay Value": 10,
+      "Sequencing": 9
     },
-    "body": "After the deliberate coldness of Kid A and Amnesiac, this is the sound of a band letting a room breathe again. Nigel Godrich's mix is the real star — the bass on '15 Step' and the strings on 'Reckoner' do more emotional work than most bands manage with lyrics. It occasionally coasts on atmosphere over song craft, which is the only thing keeping it from a perfect score.",
+    "body": "Where The Low End Theory was moody and stripped-back, Midnight Marauders is warm, confident, and endlessly replayable. Q-Tip and Phife are locked in throughout — trading bars with a chemistry that feels effortless rather than rehearsed. The production leans harder into jazz samples and live bass than anything else in their catalog, and the interludes (that robotic tour-guide voice) somehow make the whole thing feel like a single continuous set rather than a collection of tracks.",
     "tracks": [
-      { "n": 1, "title": "15 Step", "note": "That handclap sample sets the tone: off-kilter but inviting." },
-      { "n": 4, "title": "Reckoner", "note": "The falsetto and strings turn a simple chord progression into something enormous." },
-      { "n": 9, "title": "Videotape", "note": "One of the best closing tracks of the 2000s. Devastating without being loud about it." }
+      { "n": 3, "title": "Award Tour", "note": "Trini Lopez's whistle hook and Phife's opening verse — a career-best single." },
+      { "n": 9, "title": "8 Million Stories", "note": "Phife takes the lead and steals the record for four minutes straight." },
+      { "n": 13, "title": "Oh My God", "note": "Busta Rhymes' ad-libs turn a great beat into an unforgettable one." },
+      { "n": 15, "title": "Electric Relaxation", "note": "The best pure hook on the album. Still sounds effortless three decades later." }
     ]
   }
 ]
