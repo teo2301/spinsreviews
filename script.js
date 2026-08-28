@@ -35,7 +35,7 @@ function renderGrid() {
 
   grid.innerHTML = list.map(r => `
     <article class="card" data-slug="${r.slug}">
-      <div class="card-art" style="background:${r.cover_color}" data-initials="${initials(r.artist)}">
+      <div class="card-art" style="background-image:url(${r.cover_img});background-size:cover;background-position:center" data-initials="${initials(r.artist)}">
         ${renderStamp(r.overall)}
       </div>
       <div class="card-body">
@@ -99,7 +99,7 @@ function openDetail(slug) {
   overlayInner.innerHTML = `
     <button class="close-btn" id="closeBtn">&larr; Back to reviews</button>
     <div class="detail-hero">
-      <div class="detail-art" style="background:${r.cover_color}"></div>
+      <div class="detail-art" style="background-image:url(${r.cover_img});background-size:cover;background-position:center"></div>
       <div class="detail-meta">
         <div class="detail-artist">${r.artist}</div>
         <h1 class="detail-title">${r.album}</h1>
