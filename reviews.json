@@ -72,32 +72,32 @@
   "year": 2026,
   "genre": ["Neo-Soul", "Hip-Hop"],
   "cover_img": "covers/alc.jpg",
-  "overall": 0,
-  "verdict": "TYPE YOUR ONE-LINE VERDICT HERE",
+  "overall": 8.5,
+  "verdict": "It really pulls you into their combined, alchemist-fueled world.",
   "scores": {
-    "Production": 0,
-    "Songwriting": 0,
-    "Replay Value": 0,
-    "Sequencing": 0
+    "Production": 9,
+    "Songwriting": 8,
+    "Replay Value": 8,
+    "Sequencing": 8
   },
-  "body": "TYPE YOUR FULL REVIEW HERE",
+  "body": "Before the World Blows finds two artists who wouldn't necessarily work this well together on paper making it look effortless. Alchemist's production is the clear backbone - dark, jazzy, and constantly shifting texture without ever losing cohesion - while Badu moves fluidly between mysticism, cultural commentary, and genuine emotional vulnerability. The featured cast (Westside Gunn, Steve Lacy, Earl Sweatshirt, Kamasi Washington) each slot into the world rather than disrupting it. A couple of interludes and mid-album cuts dip slightly below the record's peaks, but the highs - particularly the run through tracks 11 and 12 - are among the best either artist has put out in a while. It really pulls you into their combined, alchemist-fueled world.",
   "tracks": [
-    { "n": 1, "title": "Echos", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 2, "title": "I Just Play A Part (feat. DJ Creole Princess, Westside Gunn, Joi)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 3, "title": "Crossfade", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 4, "title": "Witch Doctor", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 5, "title": "Valentine (feat. DRAM)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 6, "title": "Next 2 U", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 7, "title": "Love Me Not", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 8, "title": "Breezy", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 9, "title": "Abracadabra", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 10, "title": "To The Moon (Plan C) (feat. Steve Lacy)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 11, "title": "They Ain't You (feat. Thundercat)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 12, "title": "What The People Say (Apostle 1)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 13, "title": "Hot BiBi (Apostle 2)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 14, "title": "No I.D. (feat. Westside Gunn)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 15, "title": "I Know That Man (feat. Earl Sweatshirt)", "note": "TYPE YOUR TRACK NOTE HERE" },
-    { "n": 16, "title": "Black Box (feat. Kamasi Washington)", "note": "TYPE YOUR TRACK NOTE HERE" }
+    { "n": 1, "title": "Echos", "note": "Kicks off at a steady pace - interesting snares hold the tempo while Badu's vocals stay smooth throughout. Sharp pop culture references woven into meditations on African American identity and culture. Incredibly strong opener." },
+    { "n": 2, "title": "I Just Play A Part (feat. DJ Creole Princess, Westside Gunn, Joi)", "note": "Strong production once again, with Westside Gunn dropping a flurry of ad-libs throughout. The atmosphere is suspenseful, and the transition during the beat is enjoyable. A strong track - the features deliver, and this is my first time hearing DJ Creole Princess." },
+    { "n": 3, "title": "Crossfade", "note": "A satisfying drum break carries fantastic production once again. Badu's flow is effortless, with airy background vocals adding real texture. Lyrically, it details the fading of love between two people - an emotional, impactful track that's beautifully arranged. The bass guitar shines here, and it ends abruptly in a way that's genuinely interesting." },
+    { "n": 4, "title": "Witch Doctor", "note": "Very catchy and smooth, with brilliant production once again providing the perfect canvas for Badu to speak on all things witchcraft. No one is better suited for this subject matter than her, with that mystical edge she brings. Be glad your name wasn't in the call-outs. The track ends in an interesting place too, with the instrumental shifting tempo and genre right at the close." },
+    { "n": 5, "title": "Valentine (feat. DRAM)", "note": "A pleasant visit from DRAM provides a great feature on this one. Badu delivers a catchy, brilliant hook - airy and sweet throughout. Another great track." },
+    { "n": 6, "title": "Next 2 U", "note": "Built around a familiar sample, with textures that sit great alongside the vocals. Mysterious in tone - another atmospheric vibe from Badu. A fantastic beat switch at the end closes the track out well." },
+    { "n": 7, "title": "Love Me Not", "note": "The pace slows down here, with minimal instrumentation. A cool tempo and nice chiming textures from Alchemist, with drums that sound crisp and impactful - his production really shines on this one. The vocal dialogue is interesting and blends well with the track, coming across as funny and well structured. A genuinely interesting and enjoyable listen." },
+    { "n": 8, "title": "Breezy", "note": "Lighter in mood - upbeat and vibey, contrasting nicely with the last few tracks. The sample is fantastic and Badu delivers a strong vocal performance throughout. The piano sounds terrific here too. A powerful track where the tone switches and the vibes fully deliver." },
+    { "n": 9, "title": "Abracadabra", "note": "Interesting interlude, we hear some cool sounds and effects that transition well into the next track. Has its purpose, enjoyable." },
+    { "n": 10, "title": "To The Moon (Plan C) (feat. Steve Lacy)", "note": "This one is fun to listen to, with a strong bassline and nice piano chords. Some great FX thrown in to add more texture. Fantastic production and a well written song. Steve Lacy pulls through with a brilliant involvement as well. This one was great fun." },
+    { "n": 11, "title": "They Ain't You (feat. Thundercat)", "note": "A smooth, jazzy tempo, with Badu still consistently delivering great vocal and lyrical performances. Effortlessly catchy and enticing, with a strong atmosphere once again. The hook is very strong, and the lyrics paint a brilliant picture - this one's powerful, with vivid imagery of being at a low point both emotionally and situationally." },
+    { "n": 12, "title": "What The People Say (Apostle 1)", "note": "A track about being carefree, a highly relevant topic which is freeing and gratifying for those who experience this state. The production is special, with very interesting sounds, strong bass, and Badu's vocals sound fantastic. Simple yet a powerful message, and the music is fantastic." },
+    { "n": 13, "title": "Hot BiBi (Apostle 2)", "note": "Starts with similar energy to the previous track, but comes with a strong drum break accompanying it. The high-pitched vocals are interesting, with a great flow from Badu. Less interesting than the previous one, but still a solid offering." },
+    { "n": 14, "title": "No I.D. (feat. Westside Gunn)", "note": "The second track to feature Westside Gunn, and the vibes feel very Griselda - dark and gloomy with just an ounce of brightness. Gunn slides over this production like he's right at home, delivering a strong feature, his bars woven between Badu's vocals in a satisfying way. This one stands out by bringing rap vocals into the mix over genuinely dark production." },
+    { "n": 15, "title": "I Know That Man (feat. Earl Sweatshirt)", "note": "Earl sounds incredible here. The gospel chorus sounds beautiful and endearing. A powerful track which brings the best out of Alchemist's producer palette. He's shown a strong range of production throughout, and this is a warm offering. Perfect track." },
+    { "n": 16, "title": "Black Box (feat. Kamasi Washington)", "note": "Starts with brilliant bass playing and jazzy tones - with Kamasi Washington as the feature, the musicality here comes as no surprise. Badu speaks on things like neurotransmitters and medicinals and their effects on the individual. A lot of the track leans into spoken word, which is interesting and intriguing. This one has real lyrical substance to dig into." }
   ]
 }
-]
+ 
