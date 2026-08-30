@@ -1,103 +1,104 @@
 [
   {
-    "slug": "atcq-midnight-marauders",
-    "artist": "A Tribe Called Quest",
-    "album": "Midnight Marauders",
-    "year": 1993,
-    "genre": ["Hip-Hop", "Jazz Rap"],
-    "cover_img": "covers/tribe.jpg",
-    "overall": 9.4,
-    "verdict": "The smoothest, most confident record in the Native Tongues catalog — jazz-rap at its absolute peak.",
+    "slug": "badu-alchemist-before-the-world-blows",
+    "artist": "Erykah Badu & The Alchemist",
+    "album": "Before the World Blows",
+    "year": 2026,
+    "genre": [
+      "Neo-Soul",
+      "Hip-Hop"
+    ],
+    "cover_img": "covers/alc.jpg",
+    "overall": 8.5,
+    "verdict": "It really pulls you into their combined, alchemist-fueled world.",
     "scores": {
-      "Production": 10,
-      "Songwriting": 9,
-      "Replay Value": 10,
-      "Sequencing": 9
+      "Production": 9,
+      "Songwriting": 8,
+      "Replay Value": 8,
+      "Sequencing": 8
     },
-    "body": "Where The Low End Theory was moody and stripped-back, Midnight Marauders is warm, confident, and endlessly replayable. Q-Tip and Phife are locked in throughout — trading bars with a chemistry that feels effortless rather than rehearsed. The production leans harder into jazz samples and live bass than anything else in their catalog, and the interludes (that robotic tour-guide voice) somehow make the whole thing feel like a single continuous set rather than a collection of tracks.",
+    "body": "Before the World Blows finds two artists who wouldn't necessarily work this well together on paper making it look effortless. Alchemist's production is the clear backbone - dark, jazzy, and constantly shifting texture without ever losing cohesion - while Badu moves fluidly between mysticism, cultural commentary, and genuine emotional vulnerability. The featured cast (Westside Gunn, Steve Lacy, Earl Sweatshirt, Kamasi Washington) each slot into the world rather than disrupting it. A couple of interludes and mid-album cuts dip slightly below the record's peaks, but the highs - particularly the run through tracks 11 and 12 - are among the best either artist has put out in a while. It really pulls you into their combined, alchemist-fueled world.",
     "tracks": [
-      { "n": 1, "title": "Midnight Marauders Tour Guide", "note": "The robotic narrator interludes that thread the whole album together." },
-      { "n": 2, "title": "Steve Biko (Stir It Up)", "note": "Opens the record proper with a dense, purposeful verse from both MCs." },
-      { "n": 3, "title": "Award Tour", "note": "Trini Lopez's whistle hook and Phife's opening verse — a career-best single." },
-      { "n": 4, "title": "8 Million Stories", "note": "Phife takes the lead and steals the record for four minutes straight." },
-      { "n": 5, "title": "Sucka Nigga", "note": "A rare moment of direct commentary, handled with more nuance than the title suggests." },
-      { "n": 6, "title": "Midnight", "note": "Understated and a little eerie — the closest thing to a comedown track here." },
-      { "n": 7, "title": "We Can Get Down", "note": "A groove-first track, light on concept, heavy on pocket." },
-      { "n": 8, "title": "Electric Relaxation", "note": "The best pure hook on the album. Still sounds effortless three decades later." },
-      { "n": 9, "title": "Clap Your Hands", "note": "Playful and loose — a palate cleanser before the run of singles that follow." },
-      { "n": 10, "title": "Oh My God", "note": "Busta Rhymes' ad-libs turn a great beat into an unforgettable one." },
-      { "n": 11, "title": "Keep It Rollin'", "note": "Large Professor guests and the tempo picks up noticeably." },
-      { "n": 12, "title": "The Chase, Part II", "note": "Dense wordplay from both MCs, one of the more slept-on cuts here." },
-      { "n": 13, "title": "Lyrics to Go", "note": "Minimal beat, maximum focus on the writing itself." },
-      { "n": 14, "title": "God Lives Through", "note": "A reflective closer that lands softer than the singles but earns its place." }
+      {
+        "n": 1,
+        "title": "Echos",
+        "note": "Kicks off at a steady pace - interesting snares hold the tempo while Badu's vocals stay smooth throughout. Sharp pop culture references woven into meditations on African American identity and culture. Incredibly strong opener."
+      },
+      {
+        "n": 2,
+        "title": "I Just Play A Part (feat. DJ Creole Princess, Westside Gunn, Joi)",
+        "note": "Strong production once again, with Westside Gunn dropping a flurry of ad-libs throughout. The atmosphere is suspenseful, and the transition during the beat is enjoyable. A strong track - the features deliver, and this is my first time hearing DJ Creole Princess."
+      },
+      {
+        "n": 3,
+        "title": "Crossfade",
+        "note": "A satisfying drum break carries fantastic production once again. Badu's flow is effortless, with airy background vocals adding real texture. Lyrically, it details the fading of love between two people - an emotional, impactful track that's beautifully arranged. The bass guitar shines here, and it ends abruptly in a way that's genuinely interesting."
+      },
+      {
+        "n": 4,
+        "title": "Witch Doctor",
+        "note": "Very catchy and smooth, with brilliant production once again providing the perfect canvas for Badu to speak on all things witchcraft. No one is better suited for this subject matter than her, with that mystical edge she brings. Be glad your name wasn't in the call-outs. The track ends in an interesting place too, with the instrumental shifting tempo and genre right at the close."
+      },
+      {
+        "n": 5,
+        "title": "Valentine (feat. DRAM)",
+        "note": "A pleasant visit from DRAM provides a great feature on this one. Badu delivers a catchy, brilliant hook - airy and sweet throughout. Another great track."
+      },
+      {
+        "n": 6,
+        "title": "Next 2 U",
+        "note": "Built around a familiar sample, with textures that sit great alongside the vocals. Mysterious in tone - another atmospheric vibe from Badu. A fantastic beat switch at the end closes the track out well."
+      },
+      {
+        "n": 7,
+        "title": "Love Me Not",
+        "note": "The pace slows down here, with minimal instrumentation. A cool tempo and nice chiming textures from Alchemist, with drums that sound crisp and impactful - his production really shines on this one. The vocal dialogue is interesting and blends well with the track, coming across as funny and well structured. A genuinely interesting and enjoyable listen."
+      },
+      {
+        "n": 8,
+        "title": "Breezy",
+        "note": "Lighter in mood - upbeat and vibey, contrasting nicely with the last few tracks. The sample is fantastic and Badu delivers a strong vocal performance throughout. The piano sounds terrific here too. A powerful track where the tone switches and the vibes fully deliver."
+      },
+      {
+        "n": 9,
+        "title": "Abracadabra",
+        "note": "Interesting interlude, we hear some cool sounds and effects that transition well into the next track. Has its purpose, enjoyable."
+      },
+      {
+        "n": 10,
+        "title": "To The Moon (Plan C) (feat. Steve Lacy)",
+        "note": "This one is fun to listen to, with a strong bassline and nice piano chords. Some great FX thrown in to add more texture. Fantastic production and a well written song. Steve Lacy pulls through with a brilliant involvement as well. This one was great fun."
+      },
+      {
+        "n": 11,
+        "title": "They Ain't You (feat. Thundercat)",
+        "note": "A smooth, jazzy tempo, with Badu still consistently delivering great vocal and lyrical performances. Effortlessly catchy and enticing, with a strong atmosphere once again. The hook is very strong, and the lyrics paint a brilliant picture - this one's powerful, with vivid imagery of being at a low point both emotionally and situationally."
+      },
+      {
+        "n": 12,
+        "title": "What The People Say (Apostle 1)",
+        "note": "A track about being carefree, a highly relevant topic which is freeing and gratifying for those who experience this state. The production is special, with very interesting sounds, strong bass, and Badu's vocals sound fantastic. Simple yet a powerful message, and the music is fantastic."
+      },
+      {
+        "n": 13,
+        "title": "Hot BiBi (Apostle 2)",
+        "note": "Starts with similar energy to the previous track, but comes with a strong drum break accompanying it. The high-pitched vocals are interesting, with a great flow from Badu. Less interesting than the previous one, but still a solid offering."
+      },
+      {
+        "n": 14,
+        "title": "No I.D. (feat. Westside Gunn)",
+        "note": "The second track to feature Westside Gunn, and the vibes feel very Griselda - dark and gloomy with just an ounce of brightness. Gunn slides over this production like he's right at home, delivering a strong feature, his bars woven between Badu's vocals in a satisfying way. This one stands out by bringing rap vocals into the mix over genuinely dark production."
+      },
+      {
+        "n": 15,
+        "title": "I Know That Man (feat. Earl Sweatshirt)",
+        "note": "Earl sounds incredible here. The gospel chorus sounds beautiful and endearing. A powerful track which brings the best out of Alchemist's producer palette. He's shown a strong range of production throughout, and this is a warm offering. Perfect track."
+      },
+      {
+        "n": 16,
+        "title": "Black Box (feat. Kamasi Washington)",
+        "note": "Starts with brilliant bass playing and jazzy tones - with Kamasi Washington as the feature, the musicality here comes as no surprise. Badu speaks on things like neurotransmitters and medicinals and their effects on the individual. A lot of the track leans into spoken word, which is interesting and intriguing. This one has real lyrical substance to dig into."
+      }
     ]
-  },
-  {
-    "slug": "atcq-the-low-end-theory",
-    "artist": "A Tribe Called Quest",
-    "album": "The Low End Theory",
-    "year": 1991,
-    "genre": ["Hip-Hop", "Jazz Rap"],
-    "cover_img": "covers/low.jpg",
-    "overall": 9.6,
-    "verdict": "The blueprint for jazz-rap — sparse, bass-heavy, and still the group's most essential record.",
-    "scores": {
-      "Production": 10,
-      "Songwriting": 10,
-      "Replay Value": 9,
-      "Sequencing": 9
-    },
-    "body": "This is the sound of a group figuring out exactly what they wanted to be, and getting it right on the first real attempt. The production is stripped down to almost nothing — upright bass, a drum break, a horn stab — which puts all the weight on Q-Tip and Phife's chemistry, and they carry it completely. Ron Carter's live bass on 'Verses from the Abstract' and the posse-cut chaos of 'Scenario' show the record's full range without ever feeling scattered.",
-    "tracks": [
-      { "n": 1, "title": "Excursions", "note": "One of the great album openers in hip-hop. Sets the jazz-rap thesis immediately." },
-      { "n": 2, "title": "Buggin' Out", "note": "Phife's signature verse. He steals the record before the second track even ends." },
-      { "n": 3, "title": "Rap Promoter", "note": "Short, sharp, and a little venomous — a change of pace from the tracks around it." },
-      { "n": 4, "title": "Butter", "note": "A more melodic, reflective cut about relationships and self-respect." },
-      { "n": 5, "title": "Verses from the Abstract", "note": "Ron Carter's live upright bass gives this the warmest low end on the record." },
-      { "n": 6, "title": "Show Business", "note": "A posse cut with Brand Nubian's Diamond D, Lord Jamar, and Sadat X trading verses." },
-      { "n": 7, "title": "Vibes and Stuff", "note": "Loose and groove-driven, the title that later inspired Midnight Marauders." },
-      { "n": 8, "title": "The Infamous Date Rape", "note": "A direct, uncomfortable subject handled with more care than the era typically allowed." },
-      { "n": 9, "title": "Check the Rhime", "note": "The most quotable verse trade-off on the album, still a set staple decades later." },
-      { "n": 10, "title": "Everything Is Fair", "note": "A quieter, more contemplative moment before the album's final stretch." },
-      { "n": 11, "title": "Jazz (We've Got)", "note": "The jazz-rap thesis stated outright, sample choices as confident as the rapping." },
-      { "n": 12, "title": "Skypager", "note": "Tight and efficient — one of the shortest tracks doing the most with its runtime." },
-      { "n": 13, "title": "What?", "note": "A run of rhetorical questions over a stripped-back loop, more playful than deep." },
-      { "n": 14, "title": "Scenario", "note": "The posse cut to end all posse cuts. Busta Rhymes' verse launched his solo career." }
-    ]
-  },
-  {
-  "slug": "badu-alchemist-before-the-world-blows",
-  "artist": "Erykah Badu & The Alchemist",
-  "album": "Before the World Blows",
-  "year": 2026,
-  "genre": ["Neo-Soul", "Hip-Hop"],
-  "cover_img": "covers/alc.jpg",
-  "overall": 8.5,
-  "verdict": "It really pulls you into their combined, alchemist-fueled world.",
-  "scores": {
-    "Production": 9,
-    "Songwriting": 8,
-    "Replay Value": 8,
-    "Sequencing": 8
-  },
-  "body": "Before the World Blows finds two artists who wouldn't necessarily work this well together on paper making it look effortless. Alchemist's production is the clear backbone - dark, jazzy, and constantly shifting texture without ever losing cohesion - while Badu moves fluidly between mysticism, cultural commentary, and genuine emotional vulnerability. The featured cast (Westside Gunn, Steve Lacy, Earl Sweatshirt, Kamasi Washington) each slot into the world rather than disrupting it. A couple of interludes and mid-album cuts dip slightly below the record's peaks, but the highs - particularly the run through tracks 11 and 12 - are among the best either artist has put out in a while. It really pulls you into their combined, alchemist-fueled world.",
-  "tracks": [
-    { "n": 1, "title": "Echos", "note": "Kicks off at a steady pace - interesting snares hold the tempo while Badu's vocals stay smooth throughout. Sharp pop culture references woven into meditations on African American identity and culture. Incredibly strong opener." },
-    { "n": 2, "title": "I Just Play A Part (feat. DJ Creole Princess, Westside Gunn, Joi)", "note": "Strong production once again, with Westside Gunn dropping a flurry of ad-libs throughout. The atmosphere is suspenseful, and the transition during the beat is enjoyable. A strong track - the features deliver, and this is my first time hearing DJ Creole Princess." },
-    { "n": 3, "title": "Crossfade", "note": "A satisfying drum break carries fantastic production once again. Badu's flow is effortless, with airy background vocals adding real texture. Lyrically, it details the fading of love between two people - an emotional, impactful track that's beautifully arranged. The bass guitar shines here, and it ends abruptly in a way that's genuinely interesting." },
-    { "n": 4, "title": "Witch Doctor", "note": "Very catchy and smooth, with brilliant production once again providing the perfect canvas for Badu to speak on all things witchcraft. No one is better suited for this subject matter than her, with that mystical edge she brings. Be glad your name wasn't in the call-outs. The track ends in an interesting place too, with the instrumental shifting tempo and genre right at the close." },
-    { "n": 5, "title": "Valentine (feat. DRAM)", "note": "A pleasant visit from DRAM provides a great feature on this one. Badu delivers a catchy, brilliant hook - airy and sweet throughout. Another great track." },
-    { "n": 6, "title": "Next 2 U", "note": "Built around a familiar sample, with textures that sit great alongside the vocals. Mysterious in tone - another atmospheric vibe from Badu. A fantastic beat switch at the end closes the track out well." },
-    { "n": 7, "title": "Love Me Not", "note": "The pace slows down here, with minimal instrumentation. A cool tempo and nice chiming textures from Alchemist, with drums that sound crisp and impactful - his production really shines on this one. The vocal dialogue is interesting and blends well with the track, coming across as funny and well structured. A genuinely interesting and enjoyable listen." },
-    { "n": 8, "title": "Breezy", "note": "Lighter in mood - upbeat and vibey, contrasting nicely with the last few tracks. The sample is fantastic and Badu delivers a strong vocal performance throughout. The piano sounds terrific here too. A powerful track where the tone switches and the vibes fully deliver." },
-    { "n": 9, "title": "Abracadabra", "note": "Interesting interlude, we hear some cool sounds and effects that transition well into the next track. Has its purpose, enjoyable." },
-    { "n": 10, "title": "To The Moon (Plan C) (feat. Steve Lacy)", "note": "This one is fun to listen to, with a strong bassline and nice piano chords. Some great FX thrown in to add more texture. Fantastic production and a well written song. Steve Lacy pulls through with a brilliant involvement as well. This one was great fun." },
-    { "n": 11, "title": "They Ain't You (feat. Thundercat)", "note": "A smooth, jazzy tempo, with Badu still consistently delivering great vocal and lyrical performances. Effortlessly catchy and enticing, with a strong atmosphere once again. The hook is very strong, and the lyrics paint a brilliant picture - this one's powerful, with vivid imagery of being at a low point both emotionally and situationally." },
-    { "n": 12, "title": "What The People Say (Apostle 1)", "note": "A track about being carefree, a highly relevant topic which is freeing and gratifying for those who experience this state. The production is special, with very interesting sounds, strong bass, and Badu's vocals sound fantastic. Simple yet a powerful message, and the music is fantastic." },
-    { "n": 13, "title": "Hot BiBi (Apostle 2)", "note": "Starts with similar energy to the previous track, but comes with a strong drum break accompanying it. The high-pitched vocals are interesting, with a great flow from Badu. Less interesting than the previous one, but still a solid offering." },
-    { "n": 14, "title": "No I.D. (feat. Westside Gunn)", "note": "The second track to feature Westside Gunn, and the vibes feel very Griselda - dark and gloomy with just an ounce of brightness. Gunn slides over this production like he's right at home, delivering a strong feature, his bars woven between Badu's vocals in a satisfying way. This one stands out by bringing rap vocals into the mix over genuinely dark production." },
-    { "n": 15, "title": "I Know That Man (feat. Earl Sweatshirt)", "note": "Earl sounds incredible here. The gospel chorus sounds beautiful and endearing. A powerful track which brings the best out of Alchemist's producer palette. He's shown a strong range of production throughout, and this is a warm offering. Perfect track." },
-    { "n": 16, "title": "Black Box (feat. Kamasi Washington)", "note": "Starts with brilliant bass playing and jazzy tones - with Kamasi Washington as the feature, the musicality here comes as no surprise. Badu speaks on things like neurotransmitters and medicinals and their effects on the individual. A lot of the track leans into spoken word, which is interesting and intriguing. This one has real lyrical substance to dig into." }
-  ]
-}
+  }
 ]
