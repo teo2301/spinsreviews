@@ -64,5 +64,40 @@
       { "n": 13, "title": "What?", "note": "A run of rhetorical questions over a stripped-back loop, more playful than deep." },
       { "n": 14, "title": "Scenario", "note": "The posse cut to end all posse cuts. Busta Rhymes' verse launched his solo career." }
     ]
-  }
+  },
+  {
+  "slug": "badu-alchemist-before-the-world-blows",
+  "artist": "Erykah Badu & The Alchemist",
+  "album": "Before the World Blows",
+  "year": 2026,
+  "genre": ["Neo-Soul", "Hip-Hop"],
+  "cover_img": "covers/alc.jpg",
+  "overall": 0,
+  "verdict": "TYPE YOUR ONE-LINE VERDICT HERE",
+  "scores": {
+    "Production": 0,
+    "Songwriting": 0,
+    "Replay Value": 0,
+    "Sequencing": 0
+  },
+  "body": "TYPE YOUR FULL REVIEW HERE",
+  "tracks": [
+    { "n": 1, "title": "Echos", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 2, "title": "I Just Play A Part (feat. DJ Creole Princess, Westside Gunn, Joi)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 3, "title": "Crossfade", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 4, "title": "Witch Doctor", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 5, "title": "Valentine (feat. DRAM)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 6, "title": "Next 2 U", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 7, "title": "Love Me Not", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 8, "title": "Breezy", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 9, "title": "Abracadabra", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 10, "title": "To The Moon (Plan C) (feat. Steve Lacy)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 11, "title": "They Ain't You (feat. Thundercat)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 12, "title": "What The People Say (Apostle 1)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 13, "title": "Hot BiBi (Apostle 2)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 14, "title": "No I.D. (feat. Westside Gunn)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 15, "title": "I Know That Man (feat. Earl Sweatshirt)", "note": "TYPE YOUR TRACK NOTE HERE" },
+    { "n": 16, "title": "Black Box (feat. Kamasi Washington)", "note": "TYPE YOUR TRACK NOTE HERE" }
+  ]
+}
 ]
