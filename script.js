@@ -60,7 +60,7 @@ function renderFilters() {
   });
 }
 
-fetch('reviews.json')
+fetch('reviews.json?v=' + Date.now())
   .then(res => res.json())
   .then(data => {
     ALL_REVIEWS = data.sort((a, b) => b.overall - a.overall);

@@ -26,7 +26,7 @@ const slug = params.get('slug');
 if (!slug) {
   content.innerHTML = `<p style="color:#c1382b">No album specified. <a href="index.html">Back to reviews</a></p>`;
 } else {
-  fetch('reviews.json')
+  fetch('reviews.json?v=' + Date.now())
     .then(res => res.json())
     .then(data => {
       const r = data.find(x => x.slug === slug);
